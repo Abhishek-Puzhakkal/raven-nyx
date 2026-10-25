@@ -1,0 +1,15 @@
+[project]
+name = "raven-nyx"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "cryptography>=50.0.2",
+    "noiseprotocol>=0.3.1",
+    "pyfiglet>=1.0.4",
+    "pysocks>=1.7.1",
+    "rich>=15.0.0",
+    "stem>=1.8.2",
+    "tqdm>=4.70.1",
+]
